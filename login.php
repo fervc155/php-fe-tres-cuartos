@@ -8,11 +8,13 @@
 
 	ComprobarSesionCerradaOIndex();
 
-	if (isset($_POST['usuario']) and isset($_POST['clave']))
+
+	if (isset($_POST['email']) and isset($_POST['clave']))
 	{
-		$nombre= htmlspecialchars($_POST['usuario']);
+		$correo= htmlspecialchars($_POST['email']);
 		$clave= htmlspecialchars($_POST['clave']);	
 		$clave =md5($clave);
+
 
 
 		require 'DB.php';
@@ -25,8 +27,7 @@
 
 
 
-		$resultado = ObtenerUsuario($nombre,$clave,$conexion);
-
+		$resultado = ObtenerCliente($correo,$clave,$conexion);
 
 
 		
@@ -34,13 +35,15 @@
 		{
 			foreach ($resultado as $row)
 		    {
+		    	var_dump($row);
 
 
-		       if( $nombre == $row['nombre'] && $clave==$row['clave'])
+		       if( $correo == $row['correo'] && $clave==$row['clave'])
 		       {
 		       
 					EstablecerSesion();
-					IrAAdmin();
+					IrAIndex();
+
 		       }
 		       
 		    }

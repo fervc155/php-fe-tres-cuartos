@@ -19,6 +19,7 @@
 
 			<h2 class="titulo"><?php echo $producto['nombre']; ?></h2>
 			<h3 class="precio">$<?php echo $producto['precio']; ?></h3>
+			<h5 class="categoria"><a href="categorias.php">Categoria: <?php echo $producto['categoria']; ?></a></h5>
 			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
 			quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
@@ -35,9 +36,9 @@
 			
 				<div class="col-12 mt-4 col-lg-4">
 					
-					<a href="carrito.php?id=<?php echo $producto['id_producto']; ?>" class="btn btn-block btn-success">Carrito  <i class="fas fa-shopping-cart"></i></a>
+					<a href="carrito.php?id=<?php echo $producto['id_producto']; ?>" class="btn btn-block btn-secondary">Carrito  <i class="fas fa-shopping-cart"></i></a>
 				
-					<a href="single.php" class="btn btn-block btn-primary">Comprar  <i class="fas fa-money-check"></i></a>
+					<a href="single.php" class="btn btn-block btn-primary">Ordenar  <i class="fas fa-money-check"></i></a>
 				</div>
 
 			</div>

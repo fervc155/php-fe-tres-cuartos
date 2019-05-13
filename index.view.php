@@ -15,7 +15,7 @@
 
 		<div class="col">
 
-			<h2>-- Lo mas Destacado <i class="fas fa-star"></i> --</h2>
+			<h2>-- Categorias <i class="fas fa-book"></i> --</h2>
 
 		</div>
 
@@ -25,151 +25,47 @@
 
 
 
-<div class="container contenedor-productos">
+<div class="container contenedor-categorias my-5">
 
 	<div class="row">
 
-		<div class="col-lg-12">
+		
 
-			<div class="row">
-				
+		<?php foreach ($categorias as $categoria): ?>
+
+
 			
-				<div class="card-columns">
+			<div class="col">
 
-					<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="card-price">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>	<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-	<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="card-price">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-	<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="card-price">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-				</div>
+				<a href="categorias.php">
+					
+				<img src="productos/<?php echo $categoria['id_producto']; ?>.jpg" class="img-fluid">
+				</a>
+				<h3 class="h3 color-azul pt-3  text-center"> <?php echo  $categoria['nombre'];?></h3>
 			</div>
-		</div>
+
+		<?php endforeach ?>
+
+
+
 
 	</div>
 
+</div>
+
+
+<div class="container-fluid nosotros">
+	<div class="row">
+		<div class="col-12 col-md-6 p-0 nosotros-imagen">
+		</div>
+		<div class="col-12 col-md-6 bg-azul text-light p-3">
+
+			<h2 class="display-4 text-left p-3 ">Nosotros</h2>
+			<p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore doloribus id fuga nobis sed fugiat ex tempore soluta neque facere.</p>
+			<p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi molestias quidem Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, officia.</p>
+			
+		</div>
+	</div>
 </div>
 
 
@@ -180,7 +76,7 @@
 
 		<div class="col">
 
-			<h2>-- Lo mas Nuevo <i class="fas fa-star"></i> --</h2>
+			<h2>-- Productos <i class="fas fa-store-alt"></i> --</h2>
 
 		</div>
 
@@ -189,156 +85,7 @@
 </section>
 
 
-
-
-
-<div class="container contenedor-productos">
-
-	<div class="row">
-
-		<div class="col-lg-12">
-
-			<div class="row">
-				
-			
-				<div class="card-columns">
-
-					<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="card-price">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>	<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-	<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="card-price">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-	<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="card-price">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-
-						<img class="card-img-top img-fluid " src="img/productos/2.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-					<div class="card align-self-center">
-
-						<img class="card-img-top img-fluid " src="img/productos/1.jpg">
-
-						<div class="card-body">
-							
-
-							<h3 class="card-title">Sueter blanco Reebok</h3>
-
-							<h4 class="">$20</h4>
-
-							<a href="single.php" class="btn  btn-block btn-primary">Ver producto</a>
-
-						</div>
-					</div>
-
-				</div>
-			</div>
-		</div>
-
-	</div>
-
-</div>
-
+<?php require 'container-productos.php'; ?>
 
 
 

@@ -44,7 +44,7 @@
 					<div class="row mt-5 justify-content-end">
 				<div class="col-4 ">
 
-					<a href="single.php" class="mb-3 btn btn-success btn-block">Comprar <i class="fas fa-money-check"></i></a>
+					<a href="single.php" class="mb-3 btn btn-secondary btn-block">Ordenar <i class="fas fa-money-check"></i></a>
 					<a href="vaciarcarrito.php" class=" btn btn-block btn-primary">Vaciar Carrito <i class="fas fa-times"></i></a>
 
 				</div>

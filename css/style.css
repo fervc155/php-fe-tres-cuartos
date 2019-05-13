@@ -1,54 +1,67 @@
 :root {
-    --subtitulo: #cc33cc;
-    --gris: gray;
-    --gris2: #666;
-    --boton: #7F8164;
-    --botonhover:#6D5845;
+    --azul: #27A9E1;
+     --azulhover: #10A0E1;
 
-    --boton2: #EE3E00;
-    --boton2hover:#c39600;
+
+    --azuloscuro:#022251;
+    --gris: gray;
+
+    --rosa:#FF6B6B;
+    --gris2: #666;
+    --boton: #8CC63E;
+    --botonhover:#8fCc3f;
+
+    --claro:#79B0FF;
 
 
 }
 body
 {
-	background-color: white;
+	background-color: #f5f5f5;
 	font-family: 'Open Sans', sans-serif;
+
+}
+
+h1,h2,h3,h4,h5,h6
+{
+font-family: 'Raleway', sans-serif;
+text-transform: capitalize;
 
 }
 
 .thumb-completo
 {
-	height: 50vh;
-	width: auto;
+	max-height: 50vh;
+	width: 100%;
 }
 
-a.btn-primary
+.btn-primary
 {
 	background-color:  var(--boton) !important;
-	border:none;
+	border:none !important;
+	transition: all 0.3s ease; 
 
 }
-a.btn-primary:hover
+.btn-primary:hover
 {
 	background-color:  var(--botonhover) !important;
 }
 
 
-a.btn-secondary
+.btn-secondary
 {
-	background-color:  var(--boton2) !important;
-	border:none;
-	padding: ;
+	background-color:  var(--azul) !important;
+	border:none !important;
+	
 }
-a.btn-secondary:hover
+.btn-secondary:hover
 {
-	background-color:  var(--boton2hover) !important;
+	background-color:  var(--azulhover) !important;
 }
 section h1, section h2, section h3, section h4, section h5, section h6
 {
-	font-family: 'Raleway', sans-serif;
-	color: var(--subtitulo);
+	font-weight: 300;
+	color: var(--azul);
 	font-size: 3rem;
 	margin-bottom: 5rem;
 	margin-top:  5rem;
@@ -60,6 +73,17 @@ section h1, section h2, section h3, section h4, section h5, section h6
 }
 
 
+
+.bg-azul
+{
+	background-color: var(--azul);
+}
+
+
+.color-azul
+{
+   color: var(--azul) !important;
+}
 /**********HEADER*****/
 
 
@@ -116,6 +140,28 @@ section h1, section h2, section h3, section h4, section h5, section h6
 /************INDEX*/
 
 
+.contenedor-categorias .col
+{
+	transition: all 0.3s ease;
+}
+
+.contenedor-categorias .col:hover
+{
+	
+	transform: scale(1.05);
+}
+
+
+.nosotros .nosotros-imagen
+{
+	background-image: url('../img/banner-principal.jpg');
+	-webkit-background-size: cover;
+	background-size: cover;
+	overflow: hidden;
+	background-repeat: no-repeat;
+
+	min-height: 25vh;
+}
 
 .miniatura
 {
@@ -150,24 +196,44 @@ div.contenedor-productos div div a.btn
 }
 
 
+
+.card
+{
+	background-color: white;
+	transition: all 0.3s ease;
+}
+
+
+.card:hover
+{
+	transform: scale(1.02);
+	-webkit-box-shadow:0px 0px 50px 0px rgba(0,0,255,0.4);
+	box-shadow:0px 0px 50px 0px rgba(0,0,255,0.4);
+}
 h3.card-title
 {
-	font-family: 'Raleway', sans-serif;
-	font-size: 1.5rem;
-	text-transform: capitalize;
-	color: var(--subtitulo);
-
-}
-
-h4.card-price
-{
+	font-weight: 300;
 	font-size: 2rem;
-	color: red;
+	text-transform: capitalize;
+	color: white;
+
 }
 
+h4.card-precio
+{
+	font-size: 1.2rem;
+	color: white;
+	font-weight: 900;
+}
+
+.card span
+{
+	font-weight: 300;
+}
 div.card-body
 {
-	padding: 2rem;
+	padding: 1rem;
+	background-color: var(--azul);
 }
 
 
@@ -201,8 +267,41 @@ div.card-columns {
 }
 
 
+ /*  CATEGORIAS */
 
 
+
+ .tabmenu
+ {
+ 	background-color: var(--azuloscuro);
+ }
+
+.tabmenu .navbar
+{
+	padding: 0;
+}
+
+.tabmenu .nav-link
+{
+	margin: 0;
+	padding: 1rem;
+	color: white;
+	transition: all 0.3s ease;
+}
+
+
+.tabmenu .active
+{
+		position: relative;
+		background-color: var(--azul);
+
+}
+
+
+.tabmenu .nav-link:hover
+{
+	background-color: var(--botonhover);
+}
 /****************CARRITO ROW*****************/
 
 
@@ -214,8 +313,19 @@ div.carrito-row
 	padding: 10px;
 }
 
-/**************************** SINGLE ***************/
+/**************************** BUSCAR ***************/
 
+.buscar .form-control
+{
+	border: 1px solid var(--azul) !important;
+	border-radius: 0px;
+	color: var(--azul) !important; 
+}
+
+.buscar .btn
+{	
+	border-radius: 0px !important;
+}
 /********FOOTER***/
 
 img.imagen-single
@@ -232,7 +342,7 @@ footer.footer-superior
 
 {
 
-	background-color: var(--gris);
+	background-color: var(--azul);
 
 	margin:0;
 
@@ -267,7 +377,7 @@ footer.footer-superior
 {
 
 	margin-top: 100px;
-	background-color: var(--gris2);
+	background-color: var(--azuloscuro);
 
 	text-align: left;
 
@@ -282,9 +392,9 @@ footer.footer-superior
 
 
 
-div.single h2.titulo
+div.single .titulo
 {
-	color: var(--subtitulo);
+	color: var(--azul);
 	text-transform: capitalize;
 	font-size: 3rem;
 	font-weight: 300;
@@ -294,9 +404,21 @@ div.single h2.titulo
 
 div.single h3.precio
 {
-	color: red;
+	color: var(--azul);
 	text-transform: uppercase;
 	font-size: 3rem;
-	font-weight: 400;
+	font-weight: 700;
 }
+
+
+
+div.single .categoria a
+{
+	color: var(--azuloscuro);
+	text-transform: uppercase;
+	font-size: 1rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
 

@@ -11,8 +11,16 @@
 	{
 
 
-		$id = filter_var ( $_GET, FILTER_SANITIZE_NUMBER_INT);
+
+
+		$id = filter_var ( $_GET['id'], FILTER_SANITIZE_NUMBER_INT);
 		$tipo = filter_var($_GET['tipo'],FILTER_SANITIZE_FULL_SPECIAL_CHARS);
+
+
+		echo $id;
+		echo $tipo;
+
+
 
 		EliminarRegistro($id,$tipo,$conexion);
 

@@ -11,7 +11,12 @@ require 'DB.php';
 
 		$id=htmlspecialchars($_GET['id']);
 
+		if (!isset($conexion))
+		{
 		$conexion =  conexion();
+			
+		}
+
 
 		$producto = ObtenerProductoPorId($id,$conexion);
 

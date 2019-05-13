@@ -45,7 +45,7 @@
   			        <td><?php echo $cliente['telefono'] ?></td>
 
 
-			      <td><a href="#" class="btn btn-primary ">Eliminar</a></td>
+			      <td><a href="eliminar.php?id=<?php  echo $cliente['id_cliente']; ?>&tipo=cliente" class="btn btn-primary ">Eliminar</a></td>
 			    </tr>
 
 			  	<?php endforeach ?>

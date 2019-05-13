@@ -40,7 +40,7 @@
 			    <tr>
 			      <th scope="row"><?php  echo $usuario['id_usuario']; ?></th>
 			      <td><?php echo $usuario['nombre'] ?></td>
-			      <td><a href="#" class="btn btn-primary ">Eliminar</a></td>
+			      <td><a href="eliminar.php?id=<?php  echo $usuario['id_usuario']; ?>&tipo=usuario" class="btn btn-primary ">Eliminar</a></td>
 			    </tr>
 
 			  	<?php endforeach ?>

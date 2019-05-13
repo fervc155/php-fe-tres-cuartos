@@ -30,6 +30,7 @@
 			      <th scope="col">Categoria</th>
 			      <th scope="col">Talla</th>
 			      <th scope="col">Precio</th>
+			      <th scope="col">Opciones</th>
 			    </tr>
 			  </thead>
 			  <tbody>
@@ -43,6 +44,7 @@
 			      <td><?php echo $producto['categoria'] ?></td>
 			      <td><?php echo $producto['talla'] ?></td>
 			      <td><?php echo $producto['precio'] ?></td>
+			      <td><a href="eliminar.php?id=<?php  echo $producto['id_producto']; ?>&tipo=producto" class="btn btn-primary">Eliminar</a></td>
 			    </tr>
 
 			  	<?php endforeach ?>

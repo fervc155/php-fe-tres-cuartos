@@ -44,8 +44,11 @@
 </footer>
 
 <footer class="footer">
-	<div>
-		<p>Camisas la charreria texto de relleno 323 332 3233  las  pintas | Todos los derechos reservados</p>
+	<div class="row justify-content-center align-items-center">
+		
+		<p class="col-auto lead text-light text-center">Camisas la charreria texto de relleno 323 332 3233  las  pintas | Todos los derechos reservados</p>
+		<p class="col-auto"><a href="admin/login.php" style="color: white !important">Admin</a></p>
+	</div>
 	</div>
 
 
